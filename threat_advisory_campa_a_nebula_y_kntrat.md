@@ -117,5 +117,3 @@ Las siguientes reglas personalizadas para **Wazuh** (`local_rules.xml`) permiten
 ## 6. Referencias
 
 * **Investigación original:** CloudSEK GTI — Campaña NEBULA / KNTRAT (septiembre de 2026).
-
-* *Publicación original adaptada desde LinkedIn.*
